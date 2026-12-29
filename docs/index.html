@@ -3,7 +3,7 @@
 <p>Carregando o MSA Digital… / Loading… / Cargando…</p>
 <script>
 (async()=>{try{
- const nomes=["parts/parte-1.txt", "parts/parte-2.txt", "parts/parte-3.txt", "parts/parte-4.txt"];
+ const nomes=["parts/parte-1.txt", "parts/parte-2.txt", "parts/parte-3.txt", "parts/parte-4.txt", "parts/parte-5.txt"];
  const textos=await Promise.all(nomes.map(async n=>{const r=await fetch(n);if(!r.ok)throw new Error(n);return r.text();}));
  document.open();document.write(textos.join(''));document.close();
 }catch(e){document.body.innerHTML='<p>Não foi possível carregar. Recarregue a página.</p>';}})();
